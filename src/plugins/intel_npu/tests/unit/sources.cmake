@@ -31,6 +31,7 @@ set(OV_NPU_UNIT_TEST_SOURCES
     ${CMAKE_CURRENT_LIST_DIR}/npu/zero_profiling_test.cpp
     ${CMAKE_CURRENT_LIST_DIR}/npu/zero_wrappers_test.cpp
     ${CMAKE_CURRENT_LIST_DIR}/npuw/accuracy_checked.cpp
+    ${CMAKE_CURRENT_LIST_DIR}/npuw/import_properties_test.cpp
     ${CMAKE_CURRENT_LIST_DIR}/npuw/const_offsets_test.cpp
     ${CMAKE_CURRENT_LIST_DIR}/npuw/device_routed_moe_transform_test.cpp
     ${CMAKE_CURRENT_LIST_DIR}/npuw/dq_gather_zero_point_test.cpp
